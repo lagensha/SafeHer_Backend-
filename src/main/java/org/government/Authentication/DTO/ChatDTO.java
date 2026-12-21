@@ -11,4 +11,5 @@ public class ChatDTO {
     private Long id;
     private  String sender;
     private String content;
+    private String image;
 }
