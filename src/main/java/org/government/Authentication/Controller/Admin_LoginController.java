@@ -13,9 +13,10 @@ import java.util.List;
 @RestController
 public class Admin_LoginController  {
      final private Admin_LoginService admin_loginService;
+    @CrossOrigin(origins = "http://localhost:4200")
 
      @PostMapping("/adminLogin")
-    public void adminLogin(@PathVariable Admin_LoginDTO admin_loginDTO) {
+    public void adminLogin(@RequestBody Admin_LoginDTO admin_loginDTO) {
         admin_loginService.adminLogin(admin_loginDTO);
     }
 
