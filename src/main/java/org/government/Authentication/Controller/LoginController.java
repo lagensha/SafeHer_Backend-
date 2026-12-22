@@ -13,6 +13,7 @@ import java.util.Map;
 @RequiredArgsConstructor
 @RestController
 @RequestMapping("api/v1/login")
+@CrossOrigin(origins = "http://localhost:4200")
 public class LoginController {
     private final LoginService loginService;
 
