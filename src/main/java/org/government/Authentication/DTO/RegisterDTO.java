@@ -1,5 +1,6 @@
 package org.government.Authentication.DTO;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -12,5 +13,6 @@ public class RegisterDTO {
     String name;
     String email;
     String phoneNumber;
+    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     String password;
 }
