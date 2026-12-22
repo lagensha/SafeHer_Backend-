@@ -25,6 +25,5 @@ public class WebSocketConfig implements WebSocketMessageBrokerConfigurer {
     public  void  configureWebSocketTransport(WebSocketTransportRegistration webSocketTransportRegistration) {
         webSocketTransportRegistration.setMessageSizeLimit(1024 * 1024);
         webSocketTransportRegistration.setSendBufferSizeLimit(1024 * 1024);
-        // Configure WebSocket transport options
     }
 }
