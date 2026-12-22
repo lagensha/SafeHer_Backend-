@@ -1,4 +1,4 @@
 package org.government.Authentication.DTO;
 
-public class AttachmentDTO {
+public record AttachmentDTO(String url, String type) {
 }
