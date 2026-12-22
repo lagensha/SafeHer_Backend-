@@ -12,4 +12,5 @@ public class ChatDTO {
     private  String sender;
     private String content;
     private String image;
+    private List<AttachemntDTO> attachments;
 }
