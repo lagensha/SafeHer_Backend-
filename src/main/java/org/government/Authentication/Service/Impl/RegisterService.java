@@ -36,6 +36,7 @@ public class RegisterService implements Register_Impl {
 
     @Override
     public void deleteUser(Long id) {
+
         registerRepository.deleteById(id);
     }
 
