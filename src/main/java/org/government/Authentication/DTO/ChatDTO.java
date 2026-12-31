@@ -15,4 +15,7 @@ public class ChatDTO {
     private String content;
     private String image;
     private List<AttachmentDTO> attachments;
+    private Double latitude;
+    private Double longitude;
 }
+
